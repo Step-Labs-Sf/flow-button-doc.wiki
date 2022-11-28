@@ -51,3 +51,13 @@ For example, you can use `slds-align_absolute-center` to make the component cent
 # Outputs
 ## Component Value
 This variable gets populated by the label input in case the user clicks this button. Thanks to this you know which button was clicked by the user, simply check, if this variable is equal to the label.
+
+We highly suggest using either variable, formula or constant for the button label. This way you can check against this flow attribute, and you can prevent any typos in the decision element.
+
+![image](https://user-images.githubusercontent.com/46635736/204374844-9c5590fb-641b-49fb-b6b0-53df29fd3107.png)
+
+
+Or you can simply check if the `innerValue` is null or not.
+
+![image](https://user-images.githubusercontent.com/46635736/204374430-473a5932-332e-4cca-be02-86901d92d693.png)
+

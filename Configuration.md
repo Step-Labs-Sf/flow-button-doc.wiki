@@ -1,6 +1,6 @@
 # Inputs
 ## Button Label
-This defines the button label. It can be static or dynamic populated by formula.
+This defines the button label. It can be static or dynamicly populated by formula.
 
 ## Button Variant
 This defines the style of the button and is taken directly from the [lwc documentation](https://developer.salesforce.com/docs/component-library/bundle/lightning-button/specification).

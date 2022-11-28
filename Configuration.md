@@ -12,10 +12,13 @@ This value defaults to neutral.
 
 The appearance can be seen in the [SLDS documentation](https://www.lightningdesignsystem.com/components/buttons/).
 
+**Default:** neutral
+
 ## Navigation Type
 This defines what navigation type the button represents. The values come directly from the lwc `lightning/flowSupport` [module](https://developer.salesforce.com/docs/component-library/bundle/lightning-flow-support/documentation).
 Accepted types include NEXT, BACK, PAUSE, FINISH.
-This defaults to NEXT.
+
+**Default:** NEXT
 
 ## Icon Name
 This defines the icon which can be displayed on the left or right side of the button label.
@@ -29,8 +32,12 @@ The list of icons can be found in the [SLDS documentation](https://www.lightning
 This defines if the selected icon will be displayed on the left or right side of the button label.
 Options include left and right.
 
+**Default:** Left
+
 ## Disabled
 This defines if the button is disabled. You can utilize formula to have this attribute dynamic.
+
+**Default:** False
 
 ## Button Classes
 This defines the classes on the `lightning-button` element. Most of the time you will utilize the [SLDS classes](https://www.lightningdesignsystem.com/).

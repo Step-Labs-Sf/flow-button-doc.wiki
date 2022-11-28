@@ -15,6 +15,7 @@ The appearance can be seen in the [SLDS documentation](https://www.lightningdesi
 ## Navigation Type
 This defines what navigation type the button represents. The values come directly from the lwc `lightning/flowSupport` [module](https://developer.salesforce.com/docs/component-library/bundle/lightning-flow-support/documentation).
 Accepted types include NEXT, BACK, PAUSE, FINISH.
+This defaults to NEXT.
 
 ## Icon Name
 This defines the icon which can be displayed on the left or right side of the button label.

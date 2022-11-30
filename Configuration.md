@@ -1,64 +1,63 @@
 # Inputs
-## Button Label
-This defines the button label. It can be static or dynamicly populated by formula.
+## Button label
+Defines the label of the button. It can be static or dynamically filled with a formula.
 
-## Button Variant
-This defines the style of the button and is taken directly from the [lwc documentation](https://developer.salesforce.com/docs/component-library/bundle/lightning-button/specification).
+## Button variant
+Defines the button style and is taken directly from the [lwc](https://developer.salesforce.com/docs/component-library/bundle/lightning-button/specification) documentation.
 
 > Accepted variants include base, neutral, brand, brand-outline, destructive, destructive-text, inverse, and success.
 This value defaults to neutral.
 
 ![slds buttons](https://user-images.githubusercontent.com/46635736/204367161-74a73431-ad46-4399-83d9-f3986f8616c2.png)
 
-The appearance can be seen in the [SLDS documentation](https://www.lightningdesignsystem.com/components/buttons/).
+The layout can be seen in the [SLDS documentation](https://www.lightningdesignsystem.com/components/buttons/).
 
-**Default:** neutral
+**Default value:** neutral
 
-## Navigation Type
-This defines what navigation type the button represents. The values come directly from the lwc `lightning/flowSupport` [module](https://developer.salesforce.com/docs/component-library/bundle/lightning-flow-support/documentation).
-Accepted types include NEXT, BACK, PAUSE, FINISH.
+## Navigation type
+Specifies what type of navigation the button represents. The values come directly from the lwc `lightning/flowSupport` [module](https://developer.salesforce.com/docs/component-library/bundle/lightning-flow-support/documentation).
+Acceptable types include NEXT, BACK, PAUSE, FINISH.
 
 **Default:** NEXT
 
-## Icon Name
-This defines the icon which can be displayed on the left or right side of the button label.
-It is taken directly from the [lwc documentation](https://developer.salesforce.com/docs/component-library/bundle/lightning-button/specification).
+## Icon name
+Defines an icon that can appear on the left or right side of the button label.
+It is taken directly from the [lwc](https://developer.salesforce.com/docs/component-library/bundle/lightning-button/specification) documentation.
 
 >Names are written in the format 'utility:down' where 'utility' is the category, and 'down' is the specific icon to be displayed.
 
-The list of icons can be found in the [SLDS documentation](https://www.lightningdesignsystem.com/icons/).
+A list of icons can be found in the [SLDS documentation](https://www.lightningdesignsystem.com/icons/).
 
-## Icon Position
-This defines if the selected icon will be displayed on the left or right side of the button label.
-Options include left and right.
+## Icon position
+Determines whether the selected icon appears on the left or right side of the button label.
+Options include left and right side.
 
 **Default:** Left
 
 ## Disabled
-This defines if the button is disabled. You can utilize formula to have this attribute dynamic.
+Specifies whether the button is disabled. You can use a formula to make this attribute dynamic.
 
 **Default:** False
 
-## Button Classes
-This defines the classes on the `lightning-button` element. Most of the time you will utilize the [SLDS classes](https://www.lightningdesignsystem.com/).
+## Button classes
+Defines the classes of the `lighting-button` element. In most cases you will use [SLDS classes](https://www.lightningdesignsystem.com/).
 
-For example, you can use `slds-align_absolute-center` to make the component center in the section.
+For example, you can use `slds-align_absolute-center` to center the element in a section.
 
 ![2022-11-28 20 59 55](https://user-images.githubusercontent.com/46635736/204369990-973993c8-bdbf-4015-90d0-39722668d297.png)
 
 ![2022-11-28 21 01 18](https://user-images.githubusercontent.com/46635736/204369982-8cc4853b-9b76-49ff-8b74-b7f08fff491b.png)
 
 # Outputs
-## Component Value
-This variable gets populated by the label input in case the user clicks this button. Thanks to this you know which button was clicked by the user, simply check, if this variable is equal to the label.
+## Component value
+This variable is filled with the button label if the user clicks this button. This lets you know which button the user clicked, just check if this variable equals the label.
 
 ![image](https://user-images.githubusercontent.com/46635736/204374984-4c7c0696-f564-42ee-85b4-caffe90a96b3.png)
 
-We highly suggest using either variable, formula or constant for the button label. This way you can check against this flow attribute, and you can prevent any typos in the decision element.
+We strongly recommend using either a variable, formula, or constant for the button label. This way, you can check against this flow attribute, and you can prevent any typos in the decision element.
 
 ![image](https://user-images.githubusercontent.com/46635736/204374844-9c5590fb-641b-49fb-b6b0-53df29fd3107.png)
 
-Or you can simply check if the `innerValue` is null or not.
+Or you can simply check whether `innerValue` is null or not.
 
 ![image](https://user-images.githubusercontent.com/46635736/204374430-473a5932-332e-4cca-be02-86901d92d693.png)
-

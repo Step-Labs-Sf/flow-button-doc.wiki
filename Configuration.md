@@ -18,6 +18,8 @@ The layout can be seen in the [SLDS documentation](https://www.lightningdesignsy
 Specifies what type of navigation the button represents. The values come directly from the lwc `lightning/flowSupport` [module](https://developer.salesforce.com/docs/component-library/bundle/lightning-flow-support/documentation).
 Acceptable types include NEXT, BACK, PAUSE, FINISH.
 
+Please note that the defined type must be available on this screen. For example, if you define `Type = NEXT` and the screen is the last screen in the flow, then the only available option is `FINISH` and the button click will not proceed the user to the next element in the flow.
+
 **Default:** NEXT
 
 ## Icon name
